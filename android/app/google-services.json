@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "900481139551",
+    "project_id": "buoi10-59840",
+    "storage_bucket": "buoi10-59840.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:900481139551:android:fcbeb28154a8b05ae7ecea",
+        "android_client_info": {
+          "package_name": "com.example.bai10_firebase"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "900481139551-qvc7j9qrntkfjtj2hkfh6at0s97nvfai.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.bai10_firebase",
+            "certificate_hash": "38e87a5b1cb62e2abbd312d2b3358004598a2d08"
+          }
+        },
+        {
+          "client_id": "900481139551-8t44drcfct67q6f5f2sd1838kd2ibc38.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAWRwO88uquiDOjoLmsVOmwky5z6cthUUE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "900481139551-8t44drcfct67q6f5f2sd1838kd2ibc38.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
